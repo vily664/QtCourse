@@ -1,0 +1,8 @@
+# 构建输出
+build/
+debug/
+release/
+
+# Qt Creator 用户配置
+*.pro.user
+*.pro.user.*
