@@ -1,25 +1,25 @@
 <RCC>
     <qresource prefix="/icons">
-        <file>icons/new.svg</file>
-        <file>icons/open.svg</file>
-        <file>icons/save.svg</file>
-        <file>icons/saveas.svg</file>
-        <file>icons/exit.svg</file>
-        <file>icons/undo.svg</file>
-        <file>icons/redo.svg</file>
-        <file>icons/cut.svg</file>
-        <file>icons/copy.svg</file>
-        <file>icons/paste.svg</file>
-        <file>icons/selectall.svg</file>
-        <file>icons/find.svg</file>
-        <file>icons/replace.svg</file>
-        <file>icons/font.svg</file>
-        <file>icons/fontcolor.svg</file>
-        <file>icons/bgcolor.svg</file>
-        <file>icons/wrap.svg</file>
-        <file>icons/toolbar.svg</file>
-        <file>icons/statusbar.svg</file>
-        <file>icons/lineno.svg</file>
-        <file>icons/about.svg</file>
+        <file alias="new.svg">icons/new.svg</file>
+        <file alias="open.svg">icons/open.svg</file>
+        <file alias="save.svg">icons/save.svg</file>
+        <file alias="saveas.svg">icons/saveas.svg</file>
+        <file alias="exit.svg">icons/exit.svg</file>
+        <file alias="undo.svg">icons/undo.svg</file>
+        <file alias="redo.svg">icons/redo.svg</file>
+        <file alias="cut.svg">icons/cut.svg</file>
+        <file alias="copy.svg">icons/copy.svg</file>
+        <file alias="paste.svg">icons/paste.svg</file>
+        <file alias="selectall.svg">icons/selectall.svg</file>
+        <file alias="find.svg">icons/find.svg</file>
+        <file alias="replace.svg">icons/replace.svg</file>
+        <file alias="font.svg">icons/font.svg</file>
+        <file alias="fontcolor.svg">icons/fontcolor.svg</file>
+        <file alias="bgcolor.svg">icons/bgcolor.svg</file>
+        <file alias="wrap.svg">icons/wrap.svg</file>
+        <file alias="toolbar.svg">icons/toolbar.svg</file>
+        <file alias="statusbar.svg">icons/statusbar.svg</file>
+        <file alias="lineno.svg">icons/lineno.svg</file>
+        <file alias="about.svg">icons/about.svg</file>
     </qresource>
 </RCC>
