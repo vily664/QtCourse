@@ -41,7 +41,7 @@ ServerWindow::~ServerWindow() = default;
 void ServerWindow::buildUi()
 {
     setWindowTitle(QStringLiteral("多用户聊天室 · 服务器端"));
-    resize(900, 620);
+    resize(1000, 640);
 
     auto *central = new QWidget(this);
     auto *root = new QVBoxLayout(central);
@@ -56,7 +56,10 @@ void ServerWindow::buildUi()
 
     m_statusLabel = new QLabel(controlBox);
     m_statusLabel->setObjectName(QStringLiteral("statusLabel"));
-    m_statusLabel->setMinimumWidth(215);
+    // 状态标签按字体实际宽度留空间，避免监听地址被截断
+    m_statusLabel->setMinimumWidth(
+        m_statusLabel->fontMetrics().horizontalAdvance(
+            QStringLiteral("正在监听 255.255.255.255:65535")) + 28);
     m_statusLabel->setAlignment(Qt::AlignCenter);
 
     controlLayout->addWidget(new QLabel(QStringLiteral("监听端口"), controlBox));
