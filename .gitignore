@@ -1,0 +1,8 @@
+build-*/
+*.user
+*.pro.user
+bin/
+debug/
+release/
+*.o
+*.obj
